@@ -1,8 +1,15 @@
 # Olá! Eu sou Cleuber Nascimento 👋
 
-Tecnólogo em Gestão da Tecnologia da Informação, com experiência em suporte de TI, telecomunicações, infraestrutura, redes e atividades de manutenção. Também estudo e desenvolvo soluções usando dados, automação e desenvolvimento web.
+Tecnólogo em Gestão da Tecnologia da Informação, com experiência em suporte de TI, telecomunicações, infraestrutura, redes e atividades de manutenção. Desenvolvo projetos usando tecnologia, dados, automação e aplicações web.
 
-Atualmente, tenho direcionado meus estudos para criar aplicações que organizam informações, apoiam processos e facilitam o aprendizado.
+<p align="left">
+  <a href="https://github.com/CleuberN">
+    <img src="https://img.shields.io/badge/GitHub-CleuberN-181717?style=for-the-badge&logo=github" alt="GitHub CleuberN" />
+  </a>
+  <a href="https://cleuber-portfolio.vercel.app">
+    <img src="https://img.shields.io/badge/Portfólio-Visitar%20site-0055A4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
+  </a>
+</p>
 
 ## Sobre mim
 
@@ -14,29 +21,37 @@ Atualmente, tenho direcionado meus estudos para criar aplicações que organizam
 
 ## Tecnologias e ferramentas
 
-**Desenvolvimento:** React, JavaScript, Vite, HTML e CSS  
-**Dados:** SQL, Python, Power BI, Excel e Looker Studio  
-**Automação e processos:** Power Apps, Power Automate e n8n  
-**Ferramentas:** Git, GitHub e Visual Studio Code
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,vite,html,css,python,mysql,git,github,vscode,powershell" alt="Tecnologias: React, JavaScript, Vite, HTML, CSS, Python, MySQL, Git, GitHub, VS Code e PowerShell" />
+</p>
+
+**Dados e automação:** Power BI, Excel, Looker Studio, SQL, Power Apps, Power Automate e n8n.
 
 ## Projetos
 
-### Trilha de Formação MOE
+### [Trilha de Formação MOE](https://github.com/CleuberN/trilha-formacao-moe)
 Biblioteca digital de apoio ao aprendizado sobre montagem de eixos e semieixos, com conteúdos organizados por módulos.
 
-- [Acessar aplicação](https://formacao-moe.vercel.app/)
-- [Ver código no GitHub](https://github.com/CleuberN/trilha-formacao-moe)
+[![Abrir aplicação](https://img.shields.io/badge/Abrir-aplicação-2563EB?style=flat-square)](https://formacao-moe.vercel.app/)
+[![Ver repositório](https://img.shields.io/badge/Ver-repositório-181717?style=flat-square&logo=github)](https://github.com/CleuberN/trilha-formacao-moe)
 
-### UMC Digital
+### [UMC Digital](https://github.com/CleuberN/umc-digital)
 Projeto de apresentação digital da Unidade Móvel de Cultura, com informações sobre o caminhão-palco, equipamentos e estrutura.
 
-- [Ver código no GitHub](https://github.com/CleuberN/umc-digital)
+[![Ver repositório](https://img.shields.io/badge/Ver-repositório-181717?style=flat-square&logo=github)](https://github.com/CleuberN/umc-digital)
 
-### Portfólio profissional
+### [Portfólio profissional](https://github.com/CleuberN/cleuber-portfolio)
 Site para apresentar minha trajetória, conhecimentos e projetos.
 
-- [Acessar portfólio](https://cleuber-portfolio.vercel.app)
-- [Ver código no GitHub](https://github.com/CleuberN/cleuber-portfolio)
+[![Abrir portfólio](https://img.shields.io/badge/Abrir-portfólio-2563EB?style=flat-square)](https://cleuber-portfolio.vercel.app)
+[![Ver repositório](https://img.shields.io/badge/Ver-repositório-181717?style=flat-square&logo=github)](https://github.com/CleuberN/cleuber-portfolio)
+
+## Estatísticas do GitHub
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=CleuberN&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CleuberN&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais usadas" />
+</p>
 
 ## Objetivo profissional
 
